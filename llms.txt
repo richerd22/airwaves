@@ -62,3 +62,6 @@ A cited field guide (339 sources, about 45,289 words) to the radio spectrum over
 - How do I find out who owns a tower near me? Search the FCC's free Antenna Structure Registration database by coordinates and radius; it covers structures over 200 ft or near airports. Shorter antennas are better found through license records in the FCC's Universal Licensing System.
 - What frequency is NOAA weather radio in Boston? The Boston area NOAA Weather Radio signal is on 162.475 MHz from Blue Hill, Massachusetts. NOAA Weather Radio uses seven VHF channels between 162.400 and 162.550 MHz.
 - What is marine VHF channel 16? Channel 16, 156.800 MHz, is the international distress, safety and calling channel. The US Coast Guard announces safety broadcasts on 16 and then reads them on channel 22A.
+
+## Search data
+- Every passage with its heading, link and plain text: https://airwaves.cold.fyi/finds.json

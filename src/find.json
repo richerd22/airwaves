@@ -1,0 +1,74 @@
+{
+ "name": "The Airwaves",
+ "titles": {},
+ "noticed": [
+  [
+   "Every phone went off at once",
+   "/public-safety/#why-did-every-phone-in-the-room-go-off-at-once"
+  ],
+  [
+   "What plane is that?",
+   "/aviation/#how-does-flightradar24-know-where-planes-are"
+  ],
+  [
+   "My map thinks I'm in the river",
+   "/gps/#why-is-my-gps-wrong-downtown"
+  ],
+  [
+   "AM radio from another state, at night",
+   "/boston/#why-can-i-hear-wbz-1030-at-night-in-other-states"
+  ],
+  [
+   "The Wi-Fi drops when I microwave",
+   "/unlicensed/#why-does-my-wi-fi-drop-when-the-microwave-is-on"
+  ],
+  [
+   "A buzzing station from Russia",
+   "/hobby/#what-is-uvb-76-the-buzzer"
+  ],
+  [
+   "The police scanner went silent",
+   "/scanners/#why-did-my-scanner-go-quiet-and-do-i-need-a-digital-one"
+  ],
+  [
+   "There's a small box on the lamppost",
+   "/cellular/#is-that-a-cell-tower-or-a-small-cell"
+  ],
+  [
+   "No signal in the elevator",
+   "/basics/#why-does-my-phone-lose-signal-inside-buildings"
+  ],
+  [
+   "They put a new meter on my house",
+   "/everyday/#what-is-that-new-electric-meter-and-does-it-transmit"
+  ],
+  [
+   "Bluetooth is a strange name",
+   "/unlicensed/#why-is-bluetooth-called-bluetooth"
+  ],
+  [
+   "The space station answered",
+   "/satellites/#can-i-hear-the-international-space-station"
+  ]
+ ],
+ "headings": {},
+ "also": {},
+ "nextdoor": {
+  "public-safety": [
+   {
+    "at": "why-did-every-phone-in-the-room-go-off-at-once",
+    "name": "The Alarm",
+    "url": "https://alarm.cold.fyi/phones/#why-did-every-phone-in-the-room-go-off-at-the-same-time",
+    "text": "Why did every phone in the room go off at the same time?"
+   }
+  ],
+  "show-wireless": [
+   {
+    "at": "who-coordinates-frequencies-at-the-super-bowl",
+    "name": "The Mic",
+    "url": "https://mic.cold.fyi/wireless/#how-is-wireless-handled-at-the-super-bowl-and-eurovision",
+    "text": "How is wireless handled at the Super Bowl and Eurovision?"
+   }
+  ]
+ }
+}
