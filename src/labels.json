@@ -1,0 +1,30 @@
+{
+ "ADS-B data path: an aircraft broadcasts its GPS position, altitude, speed and identity on 1090 or 978 megahertz; volunteer and air traffic control receivers pick it up and send it over the internet to a tracking server, which also locates planes that send no position by comparing arrival times at four or more receivers (MLAT); your app shows the merged map.": [
+  1,
+  774
+ ],
+ "The ITU radio bands from VLF (3 to 30 kilohertz) to EHF (30 to 300 gigahertz), with examples: radio clocks in LF, AM in MF, shortwave in HF, FM, airband and TV in VHF, cellular, GPS, 2.4 gigahertz Wi-Fi and ADS-B in UHF, 5 and 6 gigahertz Wi-Fi and C-band 5G in SHF, and millimeter-wave 5G in EHF.": [
+  1.1,
+  703
+ ],
+ "A phone connects by radio to a small cell on a pole, a macro site on a tower or rooftop, or an indoor distributed antenna system in subways and stadiums; each connects by fiber or microwave backhaul to the carrier's core network and on to the internet or phone network.": [
+  1,
+  774
+ ],
+ "Four GPS satellites send timed signals to a receiver, which solves four unknowns: three position coordinates and its own clock error. Among tall buildings, a signal can bounce off a facade (multipath) and pull the position off.": [
+  1.2,
+  645
+ ],
+ "Spectrum chart from 10 kilohertz to 100 gigahertz with 68 bands from this guide, on a logarithmic scale.": [
+  1,
+  964
+ ],
+ "A trunked radio system: a radio requests a channel on the always-on control channel, the system grants a free voice channel from a shared pool, and every radio in that talkgroup tunes to it.": [
+  1,
+  774
+ ],
+ "Spectrum governance: the ITU Radio Regulations treaty sets the global framework; in the US, the FCC manages non-federal use and the NTIA manages federal use; the FCC issues licenses, many sold at auction, and allows unlicensed devices under Part 15; the NTIA makes federal assignments.": [
+  1.2,
+  645
+ ]
+}
